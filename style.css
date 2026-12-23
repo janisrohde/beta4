@@ -2,19 +2,12 @@
 @font-face { font-family: Rubik; src: url(schrift/rubik.woff2) format('woff2'); font-weight: 300 900; font-display: swap; }
 @font-face { font-family: 'Nunito Sans'; src: url(schrift/nunito.woff2) format('woff2'); font-weight: 200 1000; font-display: swap; }
 :root {
-    color-scheme: light dark;
+    color-scheme: only light;   /* immer hell, auch wenn das Handy im Dunkelmodus ist */
     --tinte: #1E2A4F; --leise: #56618A; --grund: #F1F6EC; --flaeche: #FFFFFF; --linie: #E0EAD8;
     --gruen: #27783A; --gruen-tief: #1E5C2C; --gruen-hell: #DDF0DC; --auf-gruen: #FFFFFF;
     --neu: #FFE8D2; --orange: #FF9A3D; --gelb: #FFC53D; --rot: #B3261E;
     --nacht: #1E2A4F; --auf-nacht: #FFFFFF; --auf-nacht-leise: #DDE3F5;
     --unten: env(safe-area-inset-bottom, 0px); --oben: env(safe-area-inset-top, 0px);
-}
-@media (prefers-color-scheme: dark) {
-    :root {
-        --tinte: #EEF2FF; --leise: #A9B4D6; --grund: #141B2E; --flaeche: #1F2942; --linie: #2E3A59;
-        --gruen: #7CCB8B; --gruen-tief: #9BDBA7; --gruen-hell: #27452F; --auf-gruen: #0E2214;
-        --neu: #4A3622; --rot: #FFB4AB; --nacht: #2A3860;
-    }
 }
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
@@ -46,7 +39,6 @@ button:active { transform: scale(.98); }
 .knopf { min-height: 58px; padding: 10px 24px; border-radius: 29px; background: var(--gruen-hell); color: var(--tinte); font-weight: 500; font-size: 1.1875rem; }
 .knopf.haupt { background: var(--gruen); color: var(--auf-gruen); }
 .knopf.rot { background: var(--rot); color: #FFF; }
-@media (prefers-color-scheme: dark) { .knopf.rot { color: #3B0906; } }
 .breit { width: 100%; }
 
 /* Übersicht */
